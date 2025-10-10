@@ -16,7 +16,7 @@
 <br>
 
 - I'm Back-end developer
-- 1 year 8 months in developing
+- More than 3 years in developing
 - PhD in Optics
 - I’m currently open for job offers
 
